@@ -11,7 +11,7 @@ I graduated from the University of Chicago in 2022, where I majored in Biologica
 
 I am broadly interested in using quantitative and physical methods to study biological phenomena. In my current research in the Phillips lab, I combine statistical physics and microbiology to examine the mechanisms underlying transcriptional regulation. 
 
-When I'm not in the lab, I enjoy [painting](https://rosalindpan.com/art/), making amigurumi, playing guitar, and going to concerts! I also enjoy travelling with my husband David to places where we can enjoy various water and snow activities.
+When I'm not in the lab, I enjoy [painting](/art/), making amigurumi, playing guitar, and going to concerts! I also enjoy travelling with my husband David to places where we can enjoy various water and snow activities.
 
 
 ## Papers
